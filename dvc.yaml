@@ -1,0 +1,19 @@
+stages:
+  generate:
+    cmd: python -m src.generate_data --rows 20000 --out data/transactions.csv
+    deps:
+      - src/data.py
+      - src/generate_data.py
+    outs:
+      - data/transactions.csv
+  train:
+    cmd: python -m src.train --data data/transactions.csv
+    deps:
+      - data/transactions.csv
+      - src/data.py
+      - src/train.py
+    outs:
+      - models/model.joblib
+    metrics:
+      - metrics.json:
+          cache: false

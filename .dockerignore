@@ -1,0 +1,8 @@
+.git
+.github
+tests
+mlruns
+mlflow.db
+models
+data
+__pycache__

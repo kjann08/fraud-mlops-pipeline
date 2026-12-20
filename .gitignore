@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+mlruns/
+mlflow.db
+models/
+data/transactions.csv
+metrics.json
+.venv/
+.DS_Store
